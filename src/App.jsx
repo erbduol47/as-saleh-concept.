@@ -4,7 +4,7 @@ import { Search, ShoppingBag, Store, UserRound, Plus, LogIn, LogOut, Menu, X, Ar
 
 const categories = ['All','Fashion','Electronics','Home & Living','Beauty','Food','Services','Other'];
 const demo = [
- {id:'d1',title:'Classic Everyday Sneakers',category:'Fashion',price:28500,location:'Katsina',description:'Comfortable everyday sneakers with a clean, versatile look.',image_url:'https://images.unsplash.com/photo-154 обув?auto=format&fit=crop&w=900&q=85'},
+ {id:'d1',title:'Classic Everyday Sneakers',category:'Fashion',price:28500,location:'Katsina',description:'Comfortable everyday sneakers with a clean, versatile look.',image_url:'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85'},
  {id:'d2',title:'Minimal Desk Setup',category:'Electronics',price:74000,location:'Kano',description:'A neat desk essential for study and work.',image_url:'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85'},
  {id:'d3',title:'Handcrafted Home Decor',category:'Home & Living',price:18500,location:'Abuja',description:'A thoughtful detail to make your space feel like home.',image_url:'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=85'},
  {id:'d4',title:'Daily Care Essentials',category:'Beauty',price:12500,location:'Lagos',description:'Simple essentials for your daily routine.',image_url:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85'}
