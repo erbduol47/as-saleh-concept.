@@ -66,8 +66,7 @@ alter table public.sales enable row level security;
 
 drop policy if exists "Profiles readable by self or admin" on public.profiles;
 create policy "Profiles readable by self or admin" on public.profiles for select using (id = auth.uid() or public.is_admin());
-drop policy if exists "Users update own basic profile" on public.profiles;
-create policy "Users update own basic profile" on public.profiles for update using (id = auth.uid()) with check (id = auth.uid() and role = (select p.role from public.profiles p where p.id = auth.uid()));
+-- Profile roles are intentionally not self-editable. Assign seller/admin roles from the Supabase SQL editor as project owner.
 drop policy if exists "Public can read active listings" on public.listings;
 create policy "Public can read active listings" on public.listings for select using (status = 'active' or seller_id = auth.uid() or public.is_admin());
 drop policy if exists "Sellers create listings" on public.listings;
